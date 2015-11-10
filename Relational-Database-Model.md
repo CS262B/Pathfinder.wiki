@@ -1,1 +1,1 @@
-![](https://github.com/CS262B/Pathfinder/blob/master/materials/RelationalModel.jpg)
+![](https://github.com/CS262B/Pathfinder/blob/master/materials/DBModel.png)
